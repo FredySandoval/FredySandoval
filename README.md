@@ -4,33 +4,30 @@ Always interested in connecting with contributors and maintainers, experimenting
 Also interested in contributing to other people’s open-source projects.
 
 
-## Pi Agent Extensions &nbsp; [![packages](https://img.shields.io/badge/pi.dev-packages-000000?style=flat-square&logo=pi&logoColor=white&labelColor=000000)](https://pi.dev/packages)
+## Pi Agent Extensions &nbsp; [![packages](https://img.shields.io/badge/pi.dev-packages-rgba(0,0,0,0)?style=flat-square&logo=pi&logoColor=white&labelColor=rgba(0,0,0,0))](https://pi.dev/packages)
 
-<img align="right" src="https://img.shields.io/badge/-%20-transparent?style=flat-square&logo=googlechrome&logoColor=white&labelColor=transparent" />
-<img align="right" src="https://img.shields.io/badge/-%20-rgba(0,0,0,0)?style=flat-square&logo=googlechrome&logoColor=white&labelColor=rgba(0,0,0,0)" />
+- <img align="right" src="https://img.shields.io/github/stars/FredySandoval/pi-browser-template?logo=github&label=%E2%AD%90%20Stars" /> <img align="right" src="https://img.shields.io/badge/-%20-rgba(0,0,0,0)?style=flat-square&logo=typescript&logoColor=white&labelColor=rgba(0,0,0,0)" /> <img align="right" src="https://img.shields.io/badge/-%20-rgba(0,0,0,0)?style=flat-square&logo=googlechrome&logoColor=white&labelColor=rgba(0,0,0,0)" /> **[pi-browser-template](https://github.com/FredySandoval/pi-browser-template)** Production-grade template for Pi-powered Chrome extensions.
 
-- <img align="right" src="https://img.shields.io/github/stars/FredySandoval/pi-browser-template?logo=github&label=%E2%AD%90%20Stars" /> <img align="right" src="https://img.shields.io/badge/-%20-000000?style=flat-square&logo=typescript&logoColor=white" /> <img align="right" src="https://img.shields.io/badge/-%20-000000?style=flat-square&logo=googlechrome&logoColor=white" /> **[pi-browser-template](https://github.com/FredySandoval/pi-browser-template)** Production-grade template for Pi-powered Chrome extensions.
+- <img align="right" src="https://img.shields.io/github/stars/FredySandoval/showsignature?logo=github&label=%E2%AD%90%20Stars" /> <img align="right" src="https://img.shields.io/badge/-%20-rgba(0,0,0,0)?style=flat-square&logo=typescript&logoColor=white&labelColor=rgba(0,0,0,0)" /> **[showsignature](https://github.com/FredySandoval/showsignature)** A cli utility to show only code signatures.
 
-- <img align="right" src="https://img.shields.io/github/stars/FredySandoval/showsignature?logo=github&label=%E2%AD%90%20Stars" /> <img align="right" src="https://img.shields.io/badge/-%20-000000?style=flat-square&logo=typescript&logoColor=white" /> **[showsignature](https://github.com/FredySandoval/showsignature)** A cli utility to show only code signatures.
+- <img align="right" src="https://img.shields.io/github/stars/FredySandoval/pi-runcat?logo=github&label=%E2%AD%90%20Stars" /> <img align="right" src="https://img.shields.io/badge/-%20-rgba(0,0,0,0)?style=flat-square&logo=typescript&logoColor=white&labelColor=rgba(0,0,0,0)" /> <img align="right" src="./assets/runcat.gif" width="20" height="20" alt="Running cat" /> **[pi-runcat](https://github.com/FredySandoval/pi-runcat)** Yet another useless running cat here...
 
-- <img align="right" src="https://img.shields.io/github/stars/FredySandoval/pi-runcat?logo=github&label=%E2%AD%90%20Stars" /> <img align="right" src="https://img.shields.io/badge/-%20-000000?style=flat-square&logo=typescript&logoColor=white" /> <img align="right" src="./assets/runcat.gif" width="20" height="20" alt="Running cat" /> **[pi-runcat](https://github.com/FredySandoval/pi-runcat)** Yet another useless running cat here...
+-  <img align="right" src="https://img.shields.io/github/stars/FredySandoval/pi-logo?logo=github&label=%E2%AD%90%20Stars" />  <img align="right" src="https://img.shields.io/badge/-%20-rgba(0,0,0,0)?style=flat-square&logo=typescript&logoColor=white&labelColor=rgba(0,0,0,0)" />**[pi-logo](https://github.com/FredySandoval/pi-logo)** A Pi extension to show a new Pi logo every time you open Pi.
 
--  <img align="right" src="https://img.shields.io/github/stars/FredySandoval/pi-logo?logo=github&label=%E2%AD%90%20Stars" />  <img align="right" src="https://img.shields.io/badge/-%20-000000?style=flat-square&logo=typescript&logoColor=white" />**[pi-logo](https://github.com/FredySandoval/pi-logo)** A Pi extension to show a new Pi logo every time you open Pi.
-
-- <img align="right" src="https://img.shields.io/badge/-%20-000000?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" /> **[pi-mini-mirror](https://github.com/FredySandoval/pi-mini-mirror)** Monitor your running Pi session and send quick steering replies from your phone over a trusted local network.
+- <img align="right" src="https://img.shields.io/badge/-%20-rgba(0,0,0,0)?style=flat-square&logo=typescript&logoColor=white&labelColor=rgba(0,0,0,0)" alt="TypeScript" /> **[pi-mini-mirror](https://github.com/FredySandoval/pi-mini-mirror)** Monitor your running Pi session and send quick steering replies from your phone over a trusted local network.
 
 ## Current Projects
 
 
-- <img align="right" src="https://img.shields.io/badge/-Rust-000000?style=flat-square&logo=rust&logoColor=white" />**[ResourceBench](https://github.com/FredySandoval/ResourceBench)** A local-first, declarative framework for reproducible benchmarks that measure software performance, resource efficiency, and reliability, and estimate infrastructure costs before deployment.
+- <img align="right" src="https://img.shields.io/badge/-Rust-rgba(0,0,0,0)?style=flat-square&logo=rust&logoColor=white&labelColor=rgba(0,0,0,0)" />**[ResourceBench](https://github.com/FredySandoval/ResourceBench)** A local-first, declarative framework for reproducible benchmarks that measure software performance, resource efficiency, and reliability, and estimate infrastructure costs before deployment.
 
-- <img align="right" src="https://img.shields.io/badge/-Rust-000000?style=flat-square&logo=rust&logoColor=white" alt="Rust" /> **[Dolvim](https://github.com/FredySandoval/Dolvim)** KDE Dolphin, recreated in the terminal, with Vim bindings and written in Rust.
+- <img align="right" src="https://img.shields.io/badge/-Rust-rgba(0,0,0,0)?style=flat-square&logo=rust&logoColor=white&labelColor=rgba(0,0,0,0)" alt="Rust" /> **[Dolvim](https://github.com/FredySandoval/Dolvim)** KDE Dolphin, recreated in the terminal, with Vim bindings and written in Rust.
 
-- <img align="right" src="https://img.shields.io/badge/-Go-000000?style=flat-square&logo=go&logoColor=white" alt="Go" /> <img align="right" src="./assets/dancing-gopher.gif" width="20" height="20" alt="Dancing Go gopher" /> **[sho-rt](https://github.com/FredySandoval/sho-rt)** A minimal, single-binary Go link shortener with a keyboard-first dashboard, SQLite storage, and a native background service.
+- <img align="right" src="https://img.shields.io/badge/-Go-rgba(0,0,0,0)?style=flat-square&logo=go&logoColor=white&labelColor=rgba(0,0,0,0)" alt="Go" /> <img align="right" src="./assets/dancing-gopher.gif" width="20" height="20" alt="Dancing Go gopher" /> **[sho-rt](https://github.com/FredySandoval/sho-rt)** A minimal, single-binary Go link shortener with a keyboard-first dashboard, SQLite storage, and a native background service.
 
-- <img align="right" src="https://img.shields.io/badge/-Rust-000000?style=flat-square&logo=rust&logoColor=white" alt="Rust" /> **[FTools](https://github.com/FredySandoval/ftools)** Command-line file clipboard tools for copying, cutting, pasting, deleting, replacing, undoing, and redoing file operations with a JSON Lines history.
+- <img align="right" src="https://img.shields.io/badge/-Rust-rgba(0,0,0,0)?style=flat-square&logo=rust&logoColor=white&labelColor=rgba(0,0,0,0)" alt="Rust" /> **[FTools](https://github.com/FredySandoval/ftools)** Command-line file clipboard tools for copying, cutting, pasting, deleting, replacing, undoing, and redoing file operations with a JSON Lines history.
 
-- <img align="right" src="https://img.shields.io/github/stars/FredySandoval/ChatGPT-CHROME_EXTENSION?logo=github&label=%E2%AD%90%20Stars" alt="GitHub stars" /><img align="right" src="https://img.shields.io/badge/-%20-000000?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" /> <img align="right" src="https://img.shields.io/badge/%F0%9F%91%A4%20%2B1000%20Active%20users-000000?style=flat-square" alt="Active users" />**[chatgpt-backup](https://github.com/FredySandoval/ChatGPT-CHROME_EXTENSION)** Back up your ChatGPT history in JSON or Markdown. [Chrome Store](https://chromewebstore.google.com/detail/chatgpt-backup/majboohgjfdnegkhadaialohhlimolcc)
+- <img align="right" src="https://img.shields.io/github/stars/FredySandoval/ChatGPT-CHROME_EXTENSION?logo=github&label=%E2%AD%90%20Stars" alt="GitHub stars" /><img align="right" src="https://img.shields.io/badge/-%20-rgba(0,0,0,0)?style=flat-square&logo=typescript&logoColor=white&labelColor=rgba(0,0,0,0)" alt="TypeScript" /> <img align="right" src="https://img.shields.io/badge/%F0%9F%91%A4%20%2B1000%20Active%20users-rgba(0,0,0,0)?style=flat-square&labelColor=rgba(0,0,0,0)" alt="Active users" />**[chatgpt-backup](https://github.com/FredySandoval/ChatGPT-CHROME_EXTENSION)** Back up your ChatGPT history in JSON or Markdown. [Chrome Store](https://chromewebstore.google.com/detail/chatgpt-backup/majboohgjfdnegkhadaialohhlimolcc)
 
 - <img align="right" src="https://img.shields.io/github/stars/FredySandoval/google-drive-api-usage-examples?logo=github&label=%E2%AD%90%20Stars" alt="GitHub stars" /> **[a google drive api guide](https://drive.fredy.dev/)** A good guide to start with the Google Drive API.
 
@@ -40,29 +37,29 @@ Also interested in contributing to other people’s open-source projects.
 
 ---
 
-![Chrome Extension](https://img.shields.io/badge/Chrome_Extension-000000?style=flat-square&logo=googlechrome&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-000000?style=flat-square&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-000000?style=flat-square&logo=javascript&logoColor=white)
-![React](https://img.shields.io/badge/React-000000?style=flat-square&logo=react&logoColor=white)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
-![Shopify](https://img.shields.io/badge/Shopify-000000?style=flat-square&logo=shopify&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-000000?style=flat-square&logo=nodedotjs&logoColor=white)
-![Codex](https://img.shields.io/badge/Codex-000000?style=flat-square&logo=openai&logoColor=white)
-![Claude](https://img.shields.io/badge/Claude-000000?style=flat-square&logo=anthropic&logoColor=white)
-![CLI](https://img.shields.io/badge/CLI-000000?style=flat-square&logo=gnubash&logoColor=white)
-![macOS](https://img.shields.io/badge/macOS-000000?style=flat-square&logo=apple&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-000000?style=flat-square&logo=linux&logoColor=white)
-![Web](https://img.shields.io/badge/Web-000000?style=flat-square&logo=googlechrome&logoColor=white)
-![Go](https://img.shields.io/badge/Go-000000?style=flat-square&logo=go&logoColor=white)
-![Python](https://img.shields.io/badge/Python-000000?style=flat-square&logo=python&logoColor=white)
-![Vue.js](https://img.shields.io/badge/Vue.js-000000?style=flat-square&logo=vuedotjs&logoColor=white)
-![Svelte](https://img.shields.io/badge/Svelte-000000?style=flat-square&logo=svelte&logoColor=white)
-![Bun](https://img.shields.io/badge/Bun-000000?style=flat-square&logo=bun&logoColor=white)
-![Rust](https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white)
+![Chrome Extension](https://img.shields.io/badge/Chrome_Extension-rgba(0,0,0,0)?style=flat-square&logo=googlechrome&logoColor=white&labelColor=rgba(0,0,0,0))
+![TypeScript](https://img.shields.io/badge/TypeScript-rgba(0,0,0,0)?style=flat-square&logo=typescript&logoColor=white&labelColor=rgba(0,0,0,0))
+![JavaScript](https://img.shields.io/badge/JavaScript-rgba(0,0,0,0)?style=flat-square&logo=javascript&logoColor=white&labelColor=rgba(0,0,0,0))
+![React](https://img.shields.io/badge/React-rgba(0,0,0,0)?style=flat-square&logo=react&logoColor=white&labelColor=rgba(0,0,0,0))
+![Next.js](https://img.shields.io/badge/Next.js-rgba(0,0,0,0)?style=flat-square&logo=nextdotjs&logoColor=white&labelColor=rgba(0,0,0,0))
+![Shopify](https://img.shields.io/badge/Shopify-rgba(0,0,0,0)?style=flat-square&logo=shopify&logoColor=white&labelColor=rgba(0,0,0,0))
+![Node.js](https://img.shields.io/badge/Node.js-rgba(0,0,0,0)?style=flat-square&logo=nodedotjs&logoColor=white&labelColor=rgba(0,0,0,0))
+![Codex](https://img.shields.io/badge/Codex-rgba(0,0,0,0)?style=flat-square&logo=openai&logoColor=white&labelColor=rgba(0,0,0,0))
+![Claude](https://img.shields.io/badge/Claude-rgba(0,0,0,0)?style=flat-square&logo=anthropic&logoColor=white&labelColor=rgba(0,0,0,0))
+![CLI](https://img.shields.io/badge/CLI-rgba(0,0,0,0)?style=flat-square&logo=gnubash&logoColor=white&labelColor=rgba(0,0,0,0))
+![macOS](https://img.shields.io/badge/macOS-rgba(0,0,0,0)?style=flat-square&logo=apple&logoColor=white&labelColor=rgba(0,0,0,0))
+![Linux](https://img.shields.io/badge/Linux-rgba(0,0,0,0)?style=flat-square&logo=linux&logoColor=white&labelColor=rgba(0,0,0,0))
+![Web](https://img.shields.io/badge/Web-rgba(0,0,0,0)?style=flat-square&logo=googlechrome&logoColor=white&labelColor=rgba(0,0,0,0))
+![Go](https://img.shields.io/badge/Go-rgba(0,0,0,0)?style=flat-square&logo=go&logoColor=white&labelColor=rgba(0,0,0,0))
+![Python](https://img.shields.io/badge/Python-rgba(0,0,0,0)?style=flat-square&logo=python&logoColor=white&labelColor=rgba(0,0,0,0))
+![Vue.js](https://img.shields.io/badge/Vue.js-rgba(0,0,0,0)?style=flat-square&logo=vuedotjs&logoColor=white&labelColor=rgba(0,0,0,0))
+![Svelte](https://img.shields.io/badge/Svelte-rgba(0,0,0,0)?style=flat-square&logo=svelte&logoColor=white&labelColor=rgba(0,0,0,0))
+![Bun](https://img.shields.io/badge/Bun-rgba(0,0,0,0)?style=flat-square&logo=bun&logoColor=white&labelColor=rgba(0,0,0,0))
+![Rust](https://img.shields.io/badge/Rust-rgba(0,0,0,0)?style=flat-square&logo=rust&logoColor=white&labelColor=rgba(0,0,0,0))
 
 ---
 
-## Blog Posts &nbsp; ![👁️ 15,000 Total post views](https://img.shields.io/badge/%F0%9F%91%81%EF%B8%8F%2015%2C000%20Total%20post%20views-000000?style=flat-square)
+## Blog Posts &nbsp; ![👁️ 15,000 Total post views](https://img.shields.io/badge/%F0%9F%91%81%EF%B8%8F%2015%2C000%20Total%20post%20views-rgba(0,0,0,0)?style=flat-square&labelColor=rgba(0,0,0,0))
 
 <!-- BLOG-POST-LIST:START -->
 - [The Google Drive API for the very, very beginner](https://dev.to/fredysandoval/the-google-drive-api-for-the-very-very-beginner-4ii9)
