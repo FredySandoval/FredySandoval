@@ -43,7 +43,7 @@ Also interested in contributing to other people’s open-source projects.
 
 - <img align="right" src="https://img.shields.io/badge/-Rust-000000?style=flat-square&logo=rust&logoColor=white" alt="Rust" /> **[Dolvim](https://github.com/FredySandoval/Dolvim)** KDE Dolphin, recreated in the terminal, with Vim bindings and written in Rust.
 
-- <img align="right" src="https://img.shields.io/badge/-Go-000000?style=flat-square&logo=go&logoColor=white" alt="Go" /> **[sho-rt](https://github.com/FredySandoval/sho-rt)** A minimal, single-binary Go link shortener with a keyboard-first dashboard, SQLite storage, and a native background service.
+- <img align="right" src="https://img.shields.io/badge/-Go-000000?style=flat-square&logo=go&logoColor=white" alt="Go" /> <img align="right" src="./assets/dancing-gopher.gif" width="20" height="20" alt="Dancing Go gopher" /> **[sho-rt](https://github.com/FredySandoval/sho-rt)** A minimal, single-binary Go link shortener with a keyboard-first dashboard, SQLite storage, and a native background service.
 
 - <img align="right" src="https://img.shields.io/badge/-Rust-000000?style=flat-square&logo=rust&logoColor=white" alt="Rust" /> **[FTools](https://github.com/FredySandoval/ftools)** Command-line file clipboard tools for copying, cutting, pasting, deleting, replacing, undoing, and redoing file operations with a JSON Lines history.
 
