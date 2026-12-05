@@ -24,36 +24,21 @@ Also interested in contributing to other people’s open-source projects.
 
 - <img align="right" src="https://img.shields.io/badge/-Rust-000000?style=flat-square&logo=rust&logoColor=white" />**[ResourceBench](https://github.com/FredySandoval/ResourceBench)** A local-first, declarative framework for reproducible benchmarks that measure software performance, resource efficiency, and reliability, and estimate infrastructure costs before deployment.
 
-- **[Dolvim](https://github.com/FredySandoval/Dolvim)** ![Rust](https://img.shields.io/badge/-Rust-CE422B?style=flat-square&logo=rust&logoColor=white)
- 
-  KDE Dolphin, recreated in the terminal, with vim bindings, written in rust btw.
+- <img align="right" src="https://img.shields.io/badge/-Rust-000000?style=flat-square&logo=rust&logoColor=white" alt="Rust" /> **[Dolvim](https://github.com/FredySandoval/Dolvim)** KDE Dolphin, recreated in the terminal, with Vim bindings and written in Rust.
 
-  
-- **[sho-rt](https://github.com/FredySandoval/sho-rt)** ![Go](https://img.shields.io/badge/-Go-00ADD8?style=flat-square&logo=go&logoColor=white) 
+- <img align="right" src="https://img.shields.io/badge/-Go-000000?style=flat-square&logo=go&logoColor=white" alt="Go" /> **[sho-rt](https://github.com/FredySandoval/sho-rt)** A minimal, single-binary Go link shortener with a keyboard-first dashboard, SQLite storage, and a native background service.
 
-  A minimal, single-binary Go link shortener with a keyboard-first dashboard, SQLite storage, and a native background service.
+- <img align="right" src="https://img.shields.io/badge/-Rust-000000?style=flat-square&logo=rust&logoColor=white" alt="Rust" /> **[FTools](https://github.com/FredySandoval/ftools)** Command-line file clipboard tools for copying, cutting, pasting, deleting, replacing, undoing, and redoing file operations with a JSON Lines history.
 
-- **[FTools](https://github.com/FredySandoval/ftools)** ![Rust](https://img.shields.io/badge/-Rust-CE422B?style=flat-square&logo=rust&logoColor=white)
+- <img align="right" src="https://img.shields.io/github/stars/FredySandoval/ChatGPT-CHROME_EXTENSION?logo=github&label=%E2%AD%90%20Stars" alt="GitHub stars" /> <img align="right" src="https://img.shields.io/badge/%F0%9F%91%A4%20%2B1000%20Active%20users-000000?style=flat-square" alt="👤 +1000 Active users" /> <img align="right" src="https://img.shields.io/badge/-%20-000000?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" /> **[chatgpt-backup](https://github.com/FredySandoval/ChatGPT-CHROME_EXTENSION)** Back up your ChatGPT history in JSON or Markdown. [Chrome Web Store](https://chromewebstore.google.com/detail/chatgpt-backup/majboohgjfdnegkhadaialohhlimolcc)
 
-  Command-line file clipboard tools for copying, cutting, pasting, deleting, replacing, undoing, and redoing file operations with a JSON Lines history.
+- <img align="right" src="https://img.shields.io/github/stars/FredySandoval/google-drive-api-usage-examples?logo=github&label=%E2%AD%90%20Stars" alt="GitHub stars" /> **[a google drive api guide](https://drive.fredy.dev/)** A good guide to start with the Google Drive API.
 
-- **[chatgpt-backup](https://github.com/FredySandoval/ChatGPT-CHROME_EXTENSION)** ![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![GitHub Repo stars](https://img.shields.io/github/stars/FredySandoval/ChatGPT-CHROME_EXTENSION?logo=github&label=%E2%AD%90%20Stars)
+- **[http parser](https://www.npmjs.com/package/@fredy-dev/http-parser)** A standalone parser for REST client HTTP files.
 
-  Backup your OpenAI ChatGPT history in JSON or Mardown `👤 +1000 Active users` [ChatGPT Backup](https://chromewebstore.google.com/detail/chatgpt-backup/majboohgjfdnegkhadaialohhlimolcc)
-    
-- **[a google drive api guide](https://drive.fredy.dev/)** ![GitHub Repo stars](https://img.shields.io/github/stars/FredySandoval/google-drive-api-usage-examples?logo=github&label=%E2%AD%90%20Stars)
+- **[lazyrequest](https://lazyrequest.fredy.dev)** Lightweight, minimal API Testing Client CLI tool inspired by VS Code REST Client syntax.
 
-  A good guide to start with the Google Drive API.
-  
-- **[http parser](https://www.npmjs.com/package/@fredy-dev/http-parser)**
-
-  A standalone parser for REST client HTTP files.
-
-- **[lazyrequest](https://lazyrequest.fredy.dev)**
-
-  Lightweight, minimal API Testing Client CLI tool inspired by VS Code REST Client syntax.
-
-## Blog Posts | 👁️ 15,000 Total post views
+## Blog Posts &nbsp; ![👁️ 15,000 Total post views](https://img.shields.io/badge/%F0%9F%91%81%EF%B8%8F%2015%2C000%20Total%20post%20views-000000?style=flat-square)
 
 <!-- BLOG-POST-LIST:START -->
 - [The Google Drive API for the very, very beginner](https://dev.to/fredysandoval/the-google-drive-api-for-the-very-very-beginner-4ii9)
