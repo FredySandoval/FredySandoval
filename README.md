@@ -9,18 +9,15 @@ Also interested in contributing to other people’s open-source projects.
  ![React](https://img.shields.io/badge/React-000000?style=flat-square&logo=react&logoColor=white)
  ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
 
-## [Pi Agent](https://pi.dev/) Extensions &nbsp; [![packages](https://img.shields.io/badge/pi.dev-packages-000000?style=flat-square)](https://pi.dev/packages)
+## [Pi Agent](https://pi.dev/) Extensions &nbsp; [![packages](https://img.shields.io/badge/pi.dev-packages-000000?style=flat-square&logo=pi&logoColor=white&labelColor=000000)](https://pi.dev/packages)
 
+- <img align="right" src="https://img.shields.io/github/stars/FredySandoval/pi-browser-template?logo=github&label=%E2%AD%90%20Stars" /> <img align="right" src="https://img.shields.io/badge/-%20-000000?style=flat-square&logo=typescript&logoColor=white" /> <img align="right" src="https://img.shields.io/badge/-%20-000000?style=flat-square&logo=googlechrome&logoColor=white" /> **[pi-browser-template](https://github.com/FredySandoval/pi-browser-template)** Production-grade template for Pi-powered Chrome extensions.
 
-- <img align="right" src="https://img.shields.io/github/stars/FredySandoval/pi-browser-template?logo=github&label=%E2%AD%90%20Stars" /><img align="right" src="https://img.shields.io/badge/-%20-3178C6?style=flat-square&logo=typescript&logoColor=white" /> <img align="right" src="https://img.shields.io/badge/-%20-4285F4?style=flat-square&logo=googlechrome&logoColor=white" /> **[pi-browser-template](https://github.com/FredySandoval/pi-browser-template)** Production-grade template for Pi-powered Chrome extensions.
+- <img align="right" src="https://img.shields.io/github/stars/FredySandoval/showsignature?logo=github&label=%E2%AD%90%20Stars" /> <img align="right" src="https://img.shields.io/badge/-%20-000000?style=flat-square&logo=typescript&logoColor=white" /> **[showsignature](https://github.com/FredySandoval/showsignature)** A cli utility to show only code signatures.
 
-- <img align="right" src="https://img.shields.io/github/stars/FredySandoval/showsignature?logo=github&label=%E2%AD%90%20Stars" /> <img align="right" src="https://img.shields.io/badge/-%20-3178C6?style=flat-square&logo=typescript&logoColor=white" /> **[showsignature](https://github.com/FredySandoval/showsignature)** A cli utility to show only code signatures.
+- <img align="right" src="https://img.shields.io/github/stars/FredySandoval/pi-runcat?logo=github&label=%E2%AD%90%20Stars" /> <img align="right" src="https://img.shields.io/badge/-%20-000000?style=flat-square&logo=typescript&logoColor=white" /> **[pi-runcat](https://github.com/FredySandoval/pi-runcat)** Yet another useless running cat here...
 
-- <img align="right" src="https://img.shields.io/github/stars/FredySandoval/pi-runcat?logo=github&label=%E2%AD%90%20Stars" /> <img align="right" src="https://img.shields.io/badge/-%20-3178C6?style=flat-square&logo=typescript&logoColor=white" /> **[pi-runcat](https://github.com/FredySandoval/pi-runcat)** Yet another useless running cat here...
-
-
-
--  <img align="right" src="https://img.shields.io/github/stars/FredySandoval/pi-logo?logo=github&label=%E2%AD%90%20Stars" />  <img align="right" src="https://img.shields.io/badge/-%20-3178C6?style=flat-square&logo=typescript&logoColor=white" />**[pi-logo](https://github.com/FredySandoval/pi-logo)** A Pi extension to show a new Pi logo every time you open Pi. 
+-  <img align="right" src="https://img.shields.io/github/stars/FredySandoval/pi-logo?logo=github&label=%E2%AD%90%20Stars" />  <img align="right" src="https://img.shields.io/badge/-%20-000000?style=flat-square&logo=typescript&logoColor=white" />**[pi-logo](https://github.com/FredySandoval/pi-logo)** A Pi extension to show a new Pi logo every time you open Pi. 
 
 ## Current Projects
 
