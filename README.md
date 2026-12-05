@@ -22,8 +22,7 @@ Also interested in contributing to other people’s open-source projects.
 ## Current Projects
 
 
-- **[ResourceBench](https://github.com/FredySandoval/ResourceBench)**
-A local-first, declarative framework for reproducible benchmarks that measure software performance, resource efficiency, and reliability, and estimate infrastructure costs before deployment.
+- <img align="right" src="https://img.shields.io/badge/-Rust-000000?style=flat-square&logo=rust&logoColor=white" />**[ResourceBench](https://github.com/FredySandoval/ResourceBench)** A local-first, declarative framework for reproducible benchmarks that measure software performance, resource efficiency, and reliability, and estimate infrastructure costs before deployment.
 
 - **[Dolvim](https://github.com/FredySandoval/Dolvim)** ![Rust](https://img.shields.io/badge/-Rust-CE422B?style=flat-square&logo=rust&logoColor=white)
  
