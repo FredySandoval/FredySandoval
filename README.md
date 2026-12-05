@@ -6,6 +6,9 @@ Also interested in contributing to other people’s open-source projects.
 
 ## Pi Agent Extensions &nbsp; [![packages](https://img.shields.io/badge/pi.dev-packages-000000?style=flat-square&logo=pi&logoColor=white&labelColor=000000)](https://pi.dev/packages)
 
+<img align="right" src="https://img.shields.io/badge/-%20-transparent?style=flat-square&logo=googlechrome&logoColor=white&labelColor=transparent" />
+<img align="right" src="https://img.shields.io/badge/-%20-rgba(0,0,0,0)?style=flat-square&logo=googlechrome&logoColor=white&labelColor=rgba(0,0,0,0)" />
+
 - <img align="right" src="https://img.shields.io/github/stars/FredySandoval/pi-browser-template?logo=github&label=%E2%AD%90%20Stars" /> <img align="right" src="https://img.shields.io/badge/-%20-000000?style=flat-square&logo=typescript&logoColor=white" /> <img align="right" src="https://img.shields.io/badge/-%20-000000?style=flat-square&logo=googlechrome&logoColor=white" /> **[pi-browser-template](https://github.com/FredySandoval/pi-browser-template)** Production-grade template for Pi-powered Chrome extensions.
 
 - <img align="right" src="https://img.shields.io/github/stars/FredySandoval/showsignature?logo=github&label=%E2%AD%90%20Stars" /> <img align="right" src="https://img.shields.io/badge/-%20-000000?style=flat-square&logo=typescript&logoColor=white" /> **[showsignature](https://github.com/FredySandoval/showsignature)** A cli utility to show only code signatures.
