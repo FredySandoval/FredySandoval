@@ -9,7 +9,7 @@ Also interested in contributing to other people’s open-source projects.
  ![React](https://img.shields.io/badge/React-000000?style=flat-square&logo=react&logoColor=white)
  ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
 
-## [Pi](https://pi.dev/) Extensions &nbsp; [![packages](https://img.shields.io/badge/pi.dev-packages-000000?style=flat-square)](https://pi.dev/packages)
+## [Pi Agent](https://pi.dev/) Extensions &nbsp; [![packages](https://img.shields.io/badge/pi.dev-packages-000000?style=flat-square)](https://pi.dev/packages)
 
 - <img align="right" src="https://img.shields.io/github/stars/FredySandoval/pi-browser-template?logo=github&label=%E2%AD%90%20Stars" /> **[pi-browser-template](https://github.com/FredySandoval/pi-browser-template)** Production-grade template for Pi-powered Chrome extensions.
 - <img align="right" src="https://img.shields.io/github/stars/FredySandoval/showsignature?label=%E2%AD%90%20Stars" /> **[showsignature](https://github.com/FredySandoval/showsignature)**  A cli utility to show only code signatures.
