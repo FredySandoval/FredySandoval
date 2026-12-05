@@ -1,7 +1,13 @@
-# Hi, I'm Fredy 👋
-Always interested in connecting with contributors and maintainers, experimenting with new ideas, and building unusually useful things.
-
-Also interested in contributing to other people’s open-source projects.
+<table>
+  <tr>
+    <td>
+      <h1>Hi, I'm Fredy 👋</h1>
+      <p>Always interested in connecting with contributors and maintainers, experimenting with new ideas, and building unusually useful things.</p>
+      <p>Also interested in contributing to other people’s open-source projects.</p>
+    </td>
+    <td><img src="./assets/orbit3.gif" width="200" alt="Orbit animation" /></td>
+  </tr>
+</table>
 
 
 ## Pi Agent Extensions &nbsp; [![packages](https://img.shields.io/badge/pi.dev-packages-rgba(0,0,0,0)?style=flat-square&logo=pi&logoColor=white&labelColor=rgba(0,0,0,0))](https://pi.dev/packages)
