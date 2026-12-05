@@ -1,8 +1,8 @@
 # Hi, I'm Fredy 👋
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/orbit3-dark.gif" />
-  <img align="right" src="./assets/orbit3.gif" width="200" alt="Orbit animation" />
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/orbit3-dark.webp" />
+  <img align="right" src="./assets/orbit3.webp" width="200" alt="Orbit animation" />
 </picture>
 
 Always interested in connecting with contributors and maintainers, experimenting with new ideas, and building unusually useful things.
@@ -14,7 +14,7 @@ Also interested in contributing to other people’s open-source projects.
 
 - <img align="right" src="https://img.shields.io/github/stars/FredySandoval/showsignature?logo=github&label=%E2%AD%90%20Stars" /> <img align="right" src="https://img.shields.io/badge/-%20-rgba(0,0,0,0)?style=flat-square&logo=typescript&logoColor=white&labelColor=rgba(0,0,0,0)" /> **[showsignature](https://github.com/FredySandoval/showsignature)** A cli utility to show only code signatures.
 
-- <img align="right" src="https://img.shields.io/github/stars/FredySandoval/pi-runcat?logo=github&label=%E2%AD%90%20Stars" /> <img align="right" src="https://img.shields.io/badge/-%20-rgba(0,0,0,0)?style=flat-square&logo=typescript&logoColor=white&labelColor=rgba(0,0,0,0)" /> <img align="right" src="./assets/runcat.gif" width="20" height="20" alt="Running cat" /> **[pi-runcat](https://github.com/FredySandoval/pi-runcat)** Yet another useless running cat here...
+- <img align="right" src="https://img.shields.io/github/stars/FredySandoval/pi-runcat?logo=github&label=%E2%AD%90%20Stars" /> <img align="right" src="https://img.shields.io/badge/-%20-rgba(0,0,0,0)?style=flat-square&logo=typescript&logoColor=white&labelColor=rgba(0,0,0,0)" /> <img align="right" src="./assets/runcat.webp" width="20" height="20" alt="Running cat" /> **[pi-runcat](https://github.com/FredySandoval/pi-runcat)** Yet another useless running cat here...
 
 -  <img align="right" src="https://img.shields.io/github/stars/FredySandoval/pi-logo?logo=github&label=%E2%AD%90%20Stars" />  <img align="right" src="https://img.shields.io/badge/-%20-rgba(0,0,0,0)?style=flat-square&logo=typescript&logoColor=white&labelColor=rgba(0,0,0,0)" />**[pi-logo](https://github.com/FredySandoval/pi-logo)** A Pi extension to show a new Pi logo every time you open Pi.
 
@@ -27,7 +27,7 @@ Also interested in contributing to other people’s open-source projects.
 
 - <img align="right" src="https://img.shields.io/badge/-Rust-rgba(0,0,0,0)?style=flat-square&logo=rust&logoColor=white&labelColor=rgba(0,0,0,0)" alt="Rust" /> **[Dolvim](https://github.com/FredySandoval/Dolvim)** KDE Dolphin, recreated in the terminal, with Vim bindings and written in Rust.
 
-- <img align="right" src="https://img.shields.io/badge/-Go-rgba(0,0,0,0)?style=flat-square&logo=go&logoColor=white&labelColor=rgba(0,0,0,0)" alt="Go" /> <img align="right" src="./assets/dancing-gopher.gif" width="20" height="20" alt="Dancing Go gopher" /> **[sho-rt](https://github.com/FredySandoval/sho-rt)** A minimal, single-binary Go link shortener with a keyboard-first dashboard, SQLite storage, and a native background service.
+- <img align="right" src="https://img.shields.io/badge/-Go-rgba(0,0,0,0)?style=flat-square&logo=go&logoColor=white&labelColor=rgba(0,0,0,0)" alt="Go" /> <img align="right" src="./assets/dancing-gopher.webp" width="20" height="20" alt="Dancing Go gopher" /> **[sho-rt](https://github.com/FredySandoval/sho-rt)** A minimal, single-binary Go link shortener with a keyboard-first dashboard, SQLite storage, and a native background service.
 
 - <img align="right" src="https://img.shields.io/badge/-Rust-rgba(0,0,0,0)?style=flat-square&logo=rust&logoColor=white&labelColor=rgba(0,0,0,0)" alt="Rust" /> **[FTools](https://github.com/FredySandoval/ftools)** Command-line file clipboard tools for copying, cutting, pasting, deleting, replacing, undoing, and redoing file operations with a JSON Lines history.
 
