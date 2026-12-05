@@ -8,6 +8,10 @@
 Always interested in connecting with contributors and maintainers, experimenting with new ideas, and building unusually useful things.
 Also interested in contributing to other people’s open-source projects.
 
+I build tools for AI coding agents. My recent focus has been around building tooling for pi coding agent.
+
+I like experimenting with cutting-edge agentic workflows and techniques, and I approach it all with a critical and practical lens. Background in Next.js, Golang and Rust.
+
 ## Pi Agent Extensions &nbsp; [![packages](https://img.shields.io/badge/pi.dev-packages-rgba(0,0,0,0)?style=flat-square&logo=pi&logoColor=white&labelColor=rgba(0,0,0,0))](https://pi.dev/packages)
 
 - <img align="right" src="https://img.shields.io/github/stars/FredySandoval/pi-browser-template?logo=github&label=%E2%AD%90%20Stars" /> <img align="right" src="https://img.shields.io/badge/-%20-rgba(0,0,0,0)?style=flat-square&logo=typescript&logoColor=white&labelColor=rgba(0,0,0,0)" /> <img align="right" src="https://img.shields.io/badge/-%20-rgba(0,0,0,0)?style=flat-square&logo=googlechrome&logoColor=white&labelColor=rgba(0,0,0,0)" /> **[pi-browser-template](https://github.com/FredySandoval/pi-browser-template)** Production-grade template for Pi-powered Chrome extensions.
