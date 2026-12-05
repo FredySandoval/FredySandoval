@@ -1,6 +1,10 @@
 # Hi, I'm Fredy 👋
 
-<img align="right" src="./assets/orbit3.gif" width="200" alt="Orbit animation" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/orbit3-dark.gif" />
+  <img align="right" src="./assets/orbit3.gif" width="200" alt="Orbit animation" />
+</picture>
+
 Always interested in connecting with contributors and maintainers, experimenting with new ideas, and building unusually useful things.
 Also interested in contributing to other people’s open-source projects.
 
