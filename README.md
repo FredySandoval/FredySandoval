@@ -15,7 +15,7 @@ Also interested in contributing to other people’s open-source projects.
 
 - <img align="right" src="https://img.shields.io/github/stars/FredySandoval/showsignature?logo=github&label=%E2%AD%90%20Stars" /> <img align="right" src="https://img.shields.io/badge/-%20-000000?style=flat-square&logo=typescript&logoColor=white" /> **[showsignature](https://github.com/FredySandoval/showsignature)** A cli utility to show only code signatures.
 
-- <img align="right" src="https://img.shields.io/github/stars/FredySandoval/pi-runcat?logo=github&label=%E2%AD%90%20Stars" /> <img align="right" src="https://img.shields.io/badge/-%20-000000?style=flat-square&logo=typescript&logoColor=white" /> **[pi-runcat](https://github.com/FredySandoval/pi-runcat)** Yet another useless running cat here...
+- <img align="right" src="https://img.shields.io/github/stars/FredySandoval/pi-runcat?logo=github&label=%E2%AD%90%20Stars" /> <img align="right" src="https://img.shields.io/badge/-%20-000000?style=flat-square&logo=typescript&logoColor=white" /> <img align="right" src="./assets/runcat.gif" width="20" height="20" alt="Running cat" /> **[pi-runcat](https://github.com/FredySandoval/pi-runcat)** Yet another useless running cat here...
 
 -  <img align="right" src="https://img.shields.io/github/stars/FredySandoval/pi-logo?logo=github&label=%E2%AD%90%20Stars" />  <img align="right" src="https://img.shields.io/badge/-%20-000000?style=flat-square&logo=typescript&logoColor=white" />**[pi-logo](https://github.com/FredySandoval/pi-logo)** A Pi extension to show a new Pi logo every time you open Pi. 
 
