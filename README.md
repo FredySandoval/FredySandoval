@@ -67,6 +67,13 @@ I like experimenting with cutting-edge agentic workflows and techniques, and I a
 
 ---
 
+## Publications
+
+**Fredy, S. (2026). Smartphone Video Analysis of Skin Color Recovery.**  
+DOI: [10.5281/zenodo.24887537](https://doi.org/10.5281/zenodo.24887537)
+
+This paper proposes using smartphone video to measure how much skin color changes and how quickly it returns after brief pressure. It outlines how to test whether a person's own recordings provide a better baseline than group averages and whether context such as recent activity or lighting improves comparisons over time. It is a methods proposal, not a diagnostic tool, and reports no participant data or performance results.
+
 ## Blog Posts &nbsp; ![👁️ 15,000 Total post views](https://img.shields.io/badge/%F0%9F%91%81%EF%B8%8F%2015%2C000%20Total%20post%20views-rgba(0,0,0,0)?style=flat-square&labelColor=rgba(0,0,0,0))
 
 <!-- BLOG-POST-LIST:START -->
