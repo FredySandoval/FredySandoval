@@ -80,10 +80,9 @@ This paper proposes using smartphone video to measure how much skin color change
 - [The Google Drive API for the very, very beginner](https://dev.to/fredysandoval/the-google-drive-api-for-the-very-very-beginner-4ii9)
 - [I'll teach you 7 Array methods. (with animations!)](https://dev.to/fredysandoval/ill-teach-you-7-array-methods-with-animations-549c)
 - [Which Programming language is faster at reading?](https://dev.to/fredysandoval/which-programming-language-is-faster-at-reading-10gn)
-- [Explaining the video "Enums Considered Harmful" of Matt Pocock](https://dev.to/fredysandoval/explaining-the-video-enums-considered-harmful-of-matt-pocock-2a20)
+- [Explaining TypeScript Enums](https://dev.to/fredysandoval/explaining-the-video-enums-considered-harmful-of-matt-pocock-2a20)
 - [Google OAuth2 for Dummies](https://dev.to/fredysandoval/google-oauth2-for-dummies-4bl1)
-- [Creating a Checkbox component using the Composition API](https://fredy.dev/blog/2023-06-04-creating-a-checkbox)
-- [How I built my side project](https://fredy.dev/blog/2022-11-18-my-story-of-how-i-built-my-side-project-microdbs)
+
 <!-- BLOG-POST-LIST:END -->
 
 ---
