@@ -69,6 +69,11 @@ I like experimenting with cutting-edge agentic workflows and techniques, and I a
 
 ## Publications
 
+**Fredy, S. (2026). How search routines change rankings in streaming benchmarks (Version 1.0.0).**<br>
+DOI: [10.5281/zenodo.25522919](https://doi.org/10.5281/zenodo.25522919)
+
+This paper examines how the choice of search routine affects rankings in streaming benchmarks.
+
 **Fredy, S. (2026). Smartphone Video Analysis of Skin Color Recovery.**  
 DOI: [10.5281/zenodo.24887537](https://doi.org/10.5281/zenodo.24887537)
 
